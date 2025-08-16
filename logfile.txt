@@ -1,0 +1,4 @@
+1755340565,action=backup,target=sample.txt,result=source_missing
+1755340651,action=backup,target=sample.txt.bak,result=ok
+1755341011,action=restore,target=sample.txt,result=dest_exists
+1755341168,action=delete,target=trash\sample.txt.1755341168.deleted,result=ok
